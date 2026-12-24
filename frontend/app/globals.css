@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #EEF0F2;
+  --bg-sidebar: #1F2D3A;
+  --accent-amber: #F2B705;
+  --accent-blue: #2A78D6;
+  --accent-red: #E34948;
+  --text-primary: #141B22;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Barlow', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: 'Barlow Semi Condensed', 'Barlow', system-ui, sans-serif;
+}
+
+/* Keyboard focus visibility */
+*:focus-visible {
+  outline: 2px solid #2A78D6;
+  outline-offset: 2px;
+}
+
+/* Prevent iOS zoom and enforce 16px input size on mobile */
+@media (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+}
