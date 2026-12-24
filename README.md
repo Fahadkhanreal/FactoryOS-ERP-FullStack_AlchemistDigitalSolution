@@ -3,9 +3,9 @@
 Full-stack role-based Factory ERP & production hierarchy system with 7-level server-side RBAC, JWT auth, Zod validation, QC defect gate, automated inventory receipts, and audit logging. Built with **Next.js (TypeScript)**, **Express.js**, and **Supabase PostgreSQL**.
 
 ## Live Deployment
-- **Frontend (Vercel):** `https://YOUR-VERCEL-APP.vercel.app`
-- **Backend API (Render / Railway):** `https://YOUR-BACKEND-APP.onrender.com`
-- **Health Check:** `https://YOUR-BACKEND-APP.onrender.com/health`
+- **Frontend (Vercel):** https://frontend-yqym.vercel.app
+- **Backend API (Railway):** https://factoryos-erp-fullstackalchemistdigitalsolution-production.up.railway.app
+- **Health Check:** https://factoryos-erp-fullstackalchemistdigitalsolution-production.up.railway.app/health
 
 ## Tech Stack
 - **Frontend:** Next.js (App Router), TypeScript, Tailwind CSS, Recharts, lucide-react, `@fontsource/barlow`, `@fontsource/barlow-semi-condensed`
